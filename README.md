@@ -111,4 +111,78 @@ npm run dev
 
 http://localhost:3000
 
+---
+
+## ⚙️ Problems Faced & Solutions
+
+### 1️⃣ Environment Variables Not Working
+**Problem:**  
+App was throwing error:  
+"Supabase environment variables are missing"
+
+**Cause:**  
+`.env.local` file was created inside the `app` folder instead of root.
+
+**Solution:**  
+Moved `.env.local` to project root (same level as package.json) and restarted server.
+
+---
+
+### 2️⃣ Git Push Rejected Error
+**Problem:**  
+Git push failed with:
+"Updates were rejected because the remote contains work..."
+
+**Cause:**  
+Remote GitHub repository already had initial files.
+
+**Solution:**  
+Used:
+
+Then resolved merge and pushed again.
+
+---
+
+### 3️⃣ OAuth Redirect Not Working
+**Problem:**  
+Clicking "Login with Google" gave:
+"localhost refused to connect"
+
+**Cause:**  
+Redirect URL was not added in Supabase Authentication settings.
+
+**Solution:**  
+Added:
+and later Vercel URL in Supabase Redirect URLs.
+
+---
+
+### 4️⃣ Bookmarks Not Showing After Adding
+**Problem:**  
+Data was inserting into database but not updating in UI.
+
+**Cause:**  
+Frontend was not re-fetching data after insert.
+
+**Solution:**  
+Called `fetchBookmarks()` immediately after successful insert.
+
+---
+
+## ▶️ Run Locally
+
+Open:
+http://localhost:3000
+
+---
+
+## 📌 Final Status
+
+✔ Authentication working  
+✔ Database connected  
+✔ Realtime updates working  
+✔ Deployment successful  
+✔ Assignment requirements completed  
+
+
 
