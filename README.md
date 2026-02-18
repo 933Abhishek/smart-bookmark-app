@@ -39,3 +39,76 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 # smart-bookmark-app
 
 >>>>>>> 6508aea4848a83181dc289e6e01fc0e629c6d9f8
+>>>>>>>
+>>>>>>> 
+# 🚀 Smart Bookmark App
+
+A full-stack Smart Bookmark application built using **Next.js (App Router)** and **Supabase**.  
+Users can log in with Google, add bookmarks, delete them, and see real-time updates.
+
+---
+
+## 🛠 Tech Stack
+
+- ⚡ Next.js 14 (App Router)
+- 🔐 Supabase (Auth + Database + Realtime)
+- 🎨 Tailwind CSS
+- 🌐 Vercel (Deployment)
+
+---
+
+## ✨ Features
+
+- ✅ Google OAuth Login
+- ✅ Protected Dashboard
+- ✅ Add Bookmark (Title + URL)
+- ✅ Delete Bookmark
+- ✅ Realtime Updates
+- ✅ User-specific Data (Each user sees only their bookmarks)
+- ✅ Responsive UI with Tailwind CSS
+
+---
+
+## 📂 Project Structure
+smart-bookmark-app/
+│
+├── app/
+│ ├── page.tsx # Login Page
+│ └── dashboard/
+│ └── page.tsx # Dashboard Page
+│
+├── lib/
+│ └── supabase.ts # Supabase Client
+│
+├── .env.local # Environment Variables (not pushed to GitHub)
+├── package.json
+└── README.md
+
+---
+
+## 🔐 Environment Variables
+
+Create a `.env.local` file in the root folder:
+
+
+### Columns:
+
+| Column      | Type      |
+|------------|----------|
+| id         | uuid (Primary Key, default: gen_random_uuid()) |
+| user_id    | text     |
+| title      | text     |
+| url        | text     |
+| created_at | timestamp (default: now()) |
+
+---
+
+## ▶️ Run Locally
+
+```bash
+npm install
+npm run dev
+
+http://localhost:3000
+
+
